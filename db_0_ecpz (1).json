@@ -28,7 +28,7 @@
       "key": "yyzy",
       "name": "优质资源",
       "type": 1,
-      "api": "https://api.yyzy-tv.vip/inc/apijson.php"
+      "api": "https://api.yyzy-tv.vip/inc/ldg_api_all.php"
     },
     {
       "key": "juliang",
